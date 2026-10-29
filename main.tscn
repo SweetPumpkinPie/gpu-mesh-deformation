@@ -28,3 +28,5 @@ script = ExtResource("1_ig7tw")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.5)
 
 [node name="BrushCursor" type="MeshInstance3D" parent="."]
+
+[node name="DeformableMesh" type="MeshInstance3D" parent="."]
