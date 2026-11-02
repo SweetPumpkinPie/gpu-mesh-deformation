@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://ctiatdi52c2qt"
+path="res://.godot/imported/deform_compute.glsl-2f6847a1801ad2a506b01146871be456.res"
+
+[deps]
+
+source_file="res://deform_compute.glsl"
+dest_files=["res://.godot/imported/deform_compute.glsl-2f6847a1801ad2a506b01146871be456.res"]
+
+[params]
+
