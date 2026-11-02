@@ -1,7 +1,7 @@
-[gd_scene load_steps=6 format=3 uid="uid://bhcx6uy8frc0r"]
+[gd_scene load_steps=6 format=3 uid="uid://dulwhc4mqosil"]
 
-[ext_resource type="Script" uid="uid://dicsk8w0qysrt" path="res://main.gd" id="1_0xm2m"]
-[ext_resource type="Script" uid="uid://gpa2ketqytiq" path="res://orbit_camera.gd" id="1_ig7tw"]
+[ext_resource type="Script" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" path="res://orbit_camera.gd" id="1_ig7tw"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
 
